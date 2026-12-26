@@ -1,0 +1,162 @@
+[
+ {
+  "name": "PBS NewsHour",
+  "topic": "news",
+  "id": "UC6ZFN9Tx6xh-skXCuRHCDpQ"
+ },
+ {
+  "name": "BBC News",
+  "topic": "news",
+  "id": "UC16niRr50-MSBwiO3YDb3RA"
+ },
+ {
+  "name": "Reuters",
+  "topic": "news",
+  "id": "UChqUTb7kYRX8-EiaN3XFrSQ"
+ },
+ {
+  "name": "DW News",
+  "topic": "news",
+  "id": "UCknLrEdhRCp1aegoMqRaCZg"
+ },
+ {
+  "name": "British Museum",
+  "topic": "history",
+  "id": "UCvpQ-l09fCVxJd3urZbxzHg"
+ },
+ {
+  "name": "Smithsonian",
+  "topic": "history",
+  "id": "UCYm9MWccmz9n2yyMx9vRrXg"
+ },
+ {
+  "name": "CNBC",
+  "topic": "money",
+  "id": "UCvJJ_dzjViJCoLf5uKUTwoA"
+ },
+ {
+  "name": "The Economist",
+  "topic": "money",
+  "id": "UC0p5jTq6Xx_DosDFxVXnWaQ"
+ },
+ {
+  "name": "The Wall Street Journal",
+  "topic": "money",
+  "id": "UCK7tptUDHh-RYDsdxO1-5QQ"
+ },
+ {
+  "name": "Kurzgesagt",
+  "topic": "science",
+  "id": "UCsXVk37bltHxD1rDPwtNM8Q"
+ },
+ {
+  "name": "Veritasium",
+  "topic": "science",
+  "id": "UCHnyfMqiRRG1u-2MsSQLbXA"
+ },
+ {
+  "name": "SciShow",
+  "topic": "science",
+  "id": "UCZYTClx2T1of7BRZ86-8fow"
+ },
+ {
+  "name": "MinutePhysics",
+  "topic": "science",
+  "id": "UCUHW94eEFW7hkUMVaZz4eDg"
+ },
+ {
+  "name": "MinuteEarth",
+  "topic": "science",
+  "id": "UCeiYXex_fwgYDonaTcSIk6w"
+ },
+ {
+  "name": "Be Smart",
+  "topic": "science",
+  "id": "UCH4BNI0-FOK2dMXoFtViWHw"
+ },
+ {
+  "name": "National Geographic",
+  "topic": "science",
+  "id": "UCpVm7bg6pXKo1Pr6k5kxG9A"
+ },
+ {
+  "name": "NASA",
+  "topic": "space",
+  "id": "UCLA_DiR1FfKNvjuUpBHmylQ"
+ },
+ {
+  "name": "PBS Space Time",
+  "topic": "space",
+  "id": "UC7_gcs09iThXybpVgjHZ_7g"
+ },
+ {
+  "name": "StarTalk",
+  "topic": "space",
+  "id": "UCqoAEDirJPjEUFcF2FklnBA"
+ },
+ {
+  "name": "Big Think",
+  "topic": "mind",
+  "id": "UCvQECJukTDE2i6aCoMnS-Vg"
+ },
+ {
+  "name": "TED",
+  "topic": "mind",
+  "id": "UCAuUUnT6oDeKwE6v1NGQxug"
+ },
+ {
+  "name": "Cleo Abram",
+  "topic": "tech",
+  "id": "UC415bOPUcGSamy543abLmRA"
+ },
+ {
+  "name": "Real Engineering",
+  "topic": "tech",
+  "id": "UCR1IuLEqb6UEA_zQ81kwXfg"
+ },
+ {
+  "name": "ColdFusion",
+  "topic": "tech",
+  "id": "UC4QZ_LsYcvcq7qOsOhpAX4A"
+ },
+ {
+  "name": "Imperial War Museums",
+  "topic": "history",
+  "id": "UC3uAjWoLZ4bSi6qI9SjALxA"
+ },
+ {
+  "name": "Extra History",
+  "topic": "history",
+  "id": "UCCODtTcd5M1JavPCOr_Uydg"
+ },
+ {
+  "name": "American Experience (PBS)",
+  "topic": "history",
+  "id": "UC5zrlRzhT_cFI9zT6uQSijg"
+ },
+ {
+  "name": "World History Encyclopedia",
+  "topic": "history",
+  "id": "UCXjB5CYw3yCS8soFozLhPFQ"
+ },
+ {
+  "name": "HistoryMarche",
+  "topic": "history",
+  "id": "UC8MX9ECowgDMTOnFTE8EUJw"
+ },
+ {
+  "name": "CSIS",
+  "topic": "world",
+  "id": "UCr5jq6MC_VCe1c5ciIZtk_w"
+ },
+ {
+  "name": "NPR's Planet Money",
+  "topic": "money",
+  "id": "UCwlvY6_2iza-QkE5CIWpIFA"
+ },
+ {
+  "name": "Two Cents (PBS)",
+  "topic": "money",
+  "id": "UCL8w_A8p8P1HWI3k6PR5Z6w"
+ }
+]

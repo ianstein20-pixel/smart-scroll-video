@@ -1,0 +1,62 @@
+{
+ "2QSkkhbl3v4": {
+  "q": "A 99% accurate test says you have a 1-in-1,000 disease. Why is it probably wrong?",
+  "o": [
+   "Most people tested are healthy, so false alarms pile up",
+   "The test is badly made",
+   "Doctors misread it"
+  ],
+  "a": 0,
+  "more": "Out of 100,000 people, about 99 true positives are buried under 999 false ones. That's roughly a 9% chance you're sick."
+ },
+ "6U6Z6pb6ewI": {
+  "q": "When you lose fat, where does most of it go?",
+  "o": [
+   "Sweat",
+   "Your breath, as carbon dioxide",
+   "It turns into muscle"
+  ],
+  "a": 1,
+  "more": "About 84% of lost fat leaves as carbon dioxide you breathe out."
+ },
+ "5kWanQjVt9U": {
+  "q": "What was wrong with the old \"locking claws\" idea?",
+  "o": [
+   "Birds don't sleep in trees",
+   "It came mostly from studying dead birds",
+   "Claws have no tendons"
+  ],
+  "a": 1,
+  "more": "Rigor mortis had tightened the claws. In live starlings the grip was loose, and balance and active leg muscles do the work."
+ },
+ "3i9-lTXrmro": {
+  "q": "What sets off a margin call?",
+  "o": [
+   "Your own share of the account falls too low",
+   "The stock hits a record high",
+   "The broker closes for the day"
+  ],
+  "a": 0,
+  "more": "Buy $10,000 of stock with $5,000 borrowed. A 20% drop leaves you $3,000 of your own, or 37.5%, which is under a 40% minimum."
+ },
+ "u_MHrw_MbTI": {
+  "q": "Why is 60 a handy number for telling time?",
+  "o": [
+   "It matches our heartbeat",
+   "It divides evenly in lots of ways",
+   "It's a multiple of 7"
+  ],
+  "a": 1,
+  "more": "60 splits evenly by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30. Ten can't even be cut into thirds."
+ },
+ "YzDlRiEuv-w": {
+  "q": "Which eyewitness identification is the most reliable, according to the talk?",
+  "o": [
+   "The one made in court",
+   "The first one, made with confidence",
+   "Any that's repeated often"
+  ],
+  "a": 1,
+  "more": "Each later test can contaminate the memory, so the speaker argues the first uncontaminated one should count most."
+ }
+}
