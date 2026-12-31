@@ -1,6 +1,125 @@
 {
-"ts": "2026-12-31T05:20:52",
+"ts": "2026-12-31T11:07:53",
 "items": [
+{
+"v": "x-1I-AUvYqo",
+"h": "Tour bus crashes in eastern Turkey, killing 23 and injuring 25.",
+"d": "2026-12-31",
+"c": "BBC News",
+"t": "news"
+},
+{
+"v": "5OuoI0_shRk",
+"h": "Dozens feared dead after avalanche buries Kashmir village.",
+"d": "2026-12-31",
+"c": "BBC News",
+"t": "news"
+},
+{
+"v": "a1u9ai_ii2M",
+"h": "Cuba 'in limbo' - BBC reports from island after US strikes.",
+"d": "2026-12-31",
+"c": "BBC News",
+"t": "news"
+},
+{
+"v": "HCNr9YKWH_M",
+"h": "Meta AI boss apologises for using slur and calling humans 'stupid'.",
+"d": "2026-12-31",
+"c": "BBC News",
+"t": "news"
+},
+{
+"v": "F-L_UputSP0",
+"h": "Mongolia installs 11-year-old spiritual leader",
+"d": "2026-12-31",
+"c": "Reuters",
+"t": "news"
+},
+{
+"v": "y77tK49vsVA",
+"h": "Flooding, power outages hit California",
+"d": "2026-12-31",
+"c": "Reuters",
+"t": "news"
+},
+{
+"v": "eBlQiGL_QxM",
+"h": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+"d": "2026-12-31",
+"c": "Reuters",
+"t": "news"
+},
+{
+"v": "pLe2RhlJEzM",
+"h": "Germany's military buildup is about to get personal | Berlin Briefing",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "Tk7L_3l_ioo",
+"h": "Merz to allies: 'We can be relied upon'",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "nuMii-4Iop0",
+"h": "The price of development in the fragile Himalayas | DW News",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "pb1JvgFECDY",
+"h": "Meet Zara, the body safety doll | DW News",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "NfFWgVV0Yi8",
+"h": "Pakistan: The women using AI to protect forests | DW News",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "-M8oceOefq0",
+"h": "The people whose lives depend on a dying wetland | DW News",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "8__Ml5yV-yw",
+"h": "The battle for control of Cuba’s economy",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "DOjqCqtwKt0",
+"h": "Sheikh Hasina: Is India interfering in Bangladesh? | DW News",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "13AmyAw16QQ",
+"h": "German town gives Canada a new Lake Ontario | DW News",
+"d": "2026-12-31",
+"c": "DW News",
+"t": "news"
+},
+{
+"v": "fVsKzRb2n1A",
+"h": "The art of the obituary | The Economist",
+"d": "2026-12-31",
+"c": "The Economist",
+"t": "money"
+},
 {
 "v": "R4DMFa2qU0I",
 "h": "How young innovators are taking on Delhi's toxic air | DW News",
@@ -933,13 +1052,6 @@
 "t": "news"
 },
 {
-"v": "QVQ1N7TG-QM",
-"h": "Hundreds mourn Hezbollah commander killed in Israeli strike",
-"d": "2026-12-28",
-"c": "Reuters",
-"t": "news"
-},
-{
 "v": "emb1makHIDU",
 "h": "Ousted Bangladesh PM Hasina denied entry to her homeland | DW News",
 "d": "2026-12-28",
@@ -954,87 +1066,10 @@
 "t": "news"
 },
 {
-"v": "gYyIpbcpfxI",
-"h": "Russia and Ukraine resume attacks after Christmas truce | DW News",
-"d": "2026-12-28",
-"c": "DW News",
-"t": "news"
-},
-{
-"v": "_qZuE7M12Mc",
-"h": "Serbia’s student-backed candidate set to win presidential election | DW News",
-"d": "2026-12-28",
-"c": "DW News",
-"t": "news"
-},
-{
-"v": "tMsyHdUxNIg",
-"h": "Argentina's $1 billion gold mystery | DW News",
-"d": "2026-12-28",
-"c": "DW News",
-"t": "news"
-},
-{
 "v": "WAjb6aBUAhM",
 "h": "What drove Heather Penney to become a fighter pilot",
 "d": "2026-12-27",
 "c": "PBS NewsHour",
-"t": "news"
-},
-{
-"v": "5TQWr9wyHSE",
-"h": "At least 21 killed in Cameroon concert crush | DW News",
-"d": "2026-12-27",
-"c": "DW News",
-"t": "news"
-},
-{
-"v": "_GMGbofkkbE",
-"h": "Will the US try in Cuba what it did in Venezuela? | DW News",
-"d": "2026-12-27",
-"c": "DW News",
-"t": "news"
-},
-{
-"v": "kJbjN67pDZg",
-"h": "At least 14 elderly people killed in retirement home fire in Brazil.",
-"d": "2026-12-27",
-"c": "BBC News",
-"t": "news"
-},
-{
-"v": "t3ZSTOTHihY",
-"h": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention.",
-"d": "2026-12-27",
-"c": "BBC News",
-"t": "news"
-},
-{
-"v": "7x5ggPFXDnw",
-"h": "Is Russia trying to push Nato with actions in Finland?",
-"d": "2026-12-27",
-"c": "BBC News",
-"t": "news"
-},
-{
-"v": "LR0tlecJEg0",
-"h": "GeoGuess: Follow the clues and figure out this place! | DW News",
-"d": "2026-12-27",
-"c": "DW News",
-"t": "news"
-},
-{
-"v": "zdGs5iyn8iE",
-"h": "Fire at Brazilian retirement home kills at least 14 | DW News",
-"d": "2026-12-27",
-"c": "DW News",
-"t": "news"
-},
-{
-"v": "7TL_9XeIb70",
-"h": "Why the world can't escape America's currency | The Dip Podcast",
-"d": "2026-12-27",
-"c": "DW News",
 "t": "news"
 },
 {
@@ -1043,27 +1078,6 @@
 "d": "2026-12-27",
 "c": "StarTalk",
 "t": "space"
-},
-{
-"v": "Lo4SVqlBj4c",
-"h": "Scores injured as Pro-Netanyahu protesters clash with Israeli police.",
-"d": "2026-12-27",
-"c": "BBC News",
-"t": "news"
-},
-{
-"v": "YYVk_M9VQA8",
-"h": "Dozens killed in Nigeria stampede | DW News",
-"d": "2026-12-27",
-"c": "DW News",
-"t": "news"
-},
-{
-"v": "x93OoIJsWqk",
-"h": "💻 'Artificial' star Andrew Garfield on scrutinizing powerful people",
-"d": "2026-12-26",
-"c": "Reuters",
-"t": "news"
 },
 {
 "v": "V0coCjPB_Fg",
@@ -1105,13 +1119,6 @@
 "h": "The national security lessons from Flight 93",
 "d": "2026-12-26",
 "c": "PBS NewsHour",
-"t": "news"
-},
-{
-"v": "WdyAZashTF0",
-"h": "Giant ancient mosaic unearthed at school of Alexander the Great",
-"d": "2026-12-26",
-"c": "Reuters",
 "t": "news"
 },
 {
